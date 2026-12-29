@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>  
+<meta charset="UTF-8">
+<meta name="viewport" content="width-device-width, initial-sale=1.0">
+<meta name="time-color" content="#111827">
+<title>Portafolio | Desarrollador </title>
+
+<style>
+  :root {
+    --background: #111827;
+    --surface: #1f2937;
+    --accent: #22d3ee;
+    --text: #f8fafc;
+    --muted: #94a3b8
+  }
+
+  *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body{
+    font-family: Arial, sams-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #334155;
+  }
+
+  .logo{
+    color: var(--accent);
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+
+  nav a {
+    color: var(-muted);
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+  }
+
+  nav a:hover {
+    color: var(--accent)
+  }
+
+  .hero {
+    min-height: 65 vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 10px;
+  }
+
+  .tag{
+    color: var(--accent);
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+  }
+
+  h1{
+    font-size: clamp (38px, 7vw, 70px);
+    line-height: 1.1;
+    max-width: 750px;
+  }
+
+  h1 span{
+    color: var(--accent);
+  }
+
+  .descripcion {
+    color: var(--muted);
+    max-width: 550px;
+    margin: 25px 0;
+  }
+
+  .button{
+    display: inline-block;
+    width: fit-content;
+    padding: 12px 22px;
+    border: 1px solid var(--accent);
+    border-radius: 5px;
+    color: var(--accent);
+    text-decoration: none;
+    transition: 0.2s;
+  }
+
+  .button:hover {
+    background: var(--accent);
+    color: var(--background);
+  }
+
+  section{
+    padding: 65px 10%;
+  }
+
+  .section-title {
+    font-size: 27px;
+    margin-bottom: 28px;
+  }
+
+  .section-title {
+    font-size: 27px;
+    margin-bottom: 28px;
+  }
+
+  .section-title span {
+    color: var(--accent);
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(
+      auto-fit, minmax(220px, 1fr)
+    );
+    gap: 18px;
+  }
+
+  .card {
+    background: var(--surface);
+    padding: 25px;
+    border: 1px solid #334155;
+    border-radius: 9px;
+  }
+
+  .card h3 {
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    border-top: 1px solid #334155;
+    font-size: 13px;
+  }
+
+  @media (max-width: 600px) {
+    header{
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    nav a {
+      margin: 0 7px;
+    }
+
+    .hero {
+      min-height: 60vh;
+    }
+  }
+</style> 
+</head>
+
+<body>
+  <header>
+    <div class="logo">DEV.PORTAFOLIO</div>
+
+    <nav>
+      <a href='#inicio'>Inicio</a>
+      <a href='#perfil'>Perfil</a>
+      <a href='#proyectos'>Proyectos</a>
+    </nav>
+      </header>
+
+  <main>
+    <section class='hero' id='inicio'>
+      <p class='tag'>SISTEMAS / DESARROLLO / DATABASES</p>
+
+      <h1>
+        Construyendo soluciones
+        <span>digitales.</span>
+      </h1>
+
+      <p class='description'>
+        Desarrollador enfocado en software,
+        bases de datos y soluciones tecnològicas.
+        Aprendiendo, construyendo y mejorando
+        cada dìa.
+      </p>
+
+      <a href='#proyectos' class='button'>
+        Explorar proyectos ->
+      </a>
+    </section>
+
+    <section id="perfil">
+      <h2>
+        Sobre <span>mí</span>
+      </h2>
+
+      <p class="description">
+        Me intereds el desarrollo de software,
+        la administraciòn de las bases de datos y
+        la construccion de herramientas que 
+        resuelevn problemas reales.
+      </p>
+    </section>
+
+    <section id='proyectos'>
+      <h2 class="section-title">
+        Mis <span>proyectos</span>
+      </h2>
+
+      <div class='cards'>
+        <article class="card">
+          <h3>Helpdesk System</h3>
+          <p>
+            Sistema de gestion y seguimiento
+            de incidencias técnicas.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Database Lab</h3>
+          <p>
+            Ejercicios y soluciones de
+            administración de bases de datos.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Web Development</h3>
+          <p>
+            interfaces web desarrolladas con
+            HTML, CSS y JavaScript.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Portafolio técnico · 2026
+  </footer>
+  
+</body>
+</html>
